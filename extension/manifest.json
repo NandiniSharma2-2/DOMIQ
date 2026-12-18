@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "DOMIQ",
+  "description": "Investigate selected domain names with the local DOMIQ character Transformer.",
+  "version": "1.0.0",
+  "permissions": [
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "DOMIQ",
+    "default_popup": "popup/popup.html"
+  }
+}

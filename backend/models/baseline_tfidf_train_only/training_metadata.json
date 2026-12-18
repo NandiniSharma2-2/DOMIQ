@@ -1,0 +1,35 @@
+{
+  "experiment": "Phase 3H fair comparison",
+  "fit_data": [
+    "backend/data/processed/train.csv"
+  ],
+  "validation_data": [
+    "backend/data/processed/validation.csv"
+  ],
+  "test_loaded": false,
+  "holdout_loaded": false,
+  "transformer_retrained": false,
+  "existing_checkpoints_modified": false,
+  "random_seed": 42,
+  "candidate_C": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "selected_C": 10.0,
+  "selection_metric": "validation macro F1",
+  "selected_thresholds": {
+    "tfidf_logistic_regression_train_only": 0.465,
+    "transformer_existing": 0.626
+  },
+  "training_examples": 69999,
+  "validation_examples": 15000,
+  "runtime_seconds": 631.5573640000075,
+  "rss_mib_start": 295.3203125,
+  "peak_process_rss_mib": 494.0625,
+  "rss_mib_end": 494.0625,
+  "available_ram_gib_start": 3.9555015563964844,
+  "available_ram_gib_end": 2.1390151977539062,
+  "cpu_percent_start": 17.4,
+  "cpu_percent_end": 20.9
+}

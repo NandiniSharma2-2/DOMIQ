@@ -1,0 +1,30 @@
+{
+  "vocab_size": 42,
+  "pad_id": 0,
+  "cls_id": 2,
+  "sep_id": 3,
+  "max_length": 256,
+  "embedding_dim": 128,
+  "num_layers": 4,
+  "num_heads": 4,
+  "feedforward_dim": 512,
+  "dropout": 0.1,
+  "num_classes": 2,
+  "label_to_id": {
+    "legit": 0,
+    "dga": 1
+  },
+  "id_to_label": [
+    "legit",
+    "dga"
+  ],
+  "pooling": "masked mean over hostname character positions only",
+  "normalization_policy": "see vocab.json; existing helper plus ASCII IDNA canonicalization",
+  "seed": 42,
+  "batch_size": 16,
+  "cpu_threads": 4,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "early_stopping_metric": "validation macro_f1"
+}

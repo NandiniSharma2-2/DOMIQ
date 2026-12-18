@@ -1,0 +1,22 @@
+{
+  "primary_dataset": "sampled_dga_legit_domains_100k.csv",
+  "holdout_dataset": "dga_legit_domains_10k.csv",
+  "excluded_dataset": "sampled_dga_legit_domains_50k.csv",
+  "normalized_domain_method": "strip lowercase; hostname extraction for URLs; strip trailing dot; remove www prefix; remove whitespace",
+  "hostname_validation": "ASCII IDNA; 253-char maximum; labels 1-63 chars; DNS label regex; at least one dot",
+  "duplicate_policy": "drop repeated normalized domains; keep first cleaned row",
+  "conflict_policy": "exclude all normalized domains with multiple labels",
+  "label_values": [
+    "dga",
+    "legit"
+  ],
+  "split": {
+    "train_fraction": 0.7,
+    "validation_fraction": 0.15,
+    "test_fraction": 0.15,
+    "random_seed": 42,
+    "method": "stratified two-stage split"
+  },
+  "holdout": "remove normalized overlaps with cleaned primary",
+  "indices_scope": "indices in cleaned primary dataframe"
+}

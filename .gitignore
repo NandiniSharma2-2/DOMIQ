@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+*.joblib
+**/.ipynb_checkpoints/
+.github/modernize/.runtime/
+backend/models/transformer_smoke_test/
+*.docx
+*.pptx
+02_Jupyter_Notebooks.zip

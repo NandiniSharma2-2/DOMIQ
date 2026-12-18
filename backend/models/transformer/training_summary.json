@@ -1,0 +1,32 @@
+{
+  "device": "cpu",
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 10,
+  "training_duration_seconds": 2825.7703642999986,
+  "peak_process_rss_mib": 442.2890625,
+  "available_ram_gib_initial": 4.073474884033203,
+  "available_ram_gib_final": 4.497093200683594,
+  "cpu_utilization_percent_samples": [
+    22.8,
+    30.9,
+    25.0,
+    27.3,
+    24.7,
+    32.9,
+    32.9,
+    31.7,
+    24.1,
+    37.2
+  ],
+  "cpu_utilization_percent_average": 28.95,
+  "training_loss": 0.15955169671127106,
+  "validation_loss": 0.16933825196921826,
+  "validation_accuracy": 0.9364,
+  "validation_macro_f1": 0.9363955120673315,
+  "datasets_used": [
+    "train.csv",
+    "validation.csv"
+  ],
+  "test_or_holdout_loaded": false
+}

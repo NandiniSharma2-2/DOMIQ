@@ -1,0 +1,98 @@
+[
+  {
+    "C": 0.1,
+    "metrics": {
+      "accuracy": 0.8476,
+      "dga_precision": 0.8629908103592314,
+      "dga_recall": 0.8264,
+      "macro_precision": 0.8482260268219795,
+      "macro_recall": 0.8476,
+      "macro_f1": 0.8475314745459199,
+      "roc_auc": 0.9260664533333334,
+      "confusion_matrix": {
+        "labels": [
+          "legit",
+          "dga"
+        ],
+        "matrix": [
+          [
+            6516,
+            984
+          ],
+          [
+            1302,
+            6198
+          ]
+        ]
+      },
+      "false_positive_count": 984,
+      "false_negative_count": 1302,
+      "false_positive_rate": 0.1312,
+      "false_negative_rate": 0.1736
+    }
+  },
+  {
+    "C": 1.0,
+    "metrics": {
+      "accuracy": 0.9135333333333333,
+      "dga_precision": 0.9200866856291481,
+      "dga_recall": 0.9057333333333333,
+      "macro_precision": 0.9136339953024302,
+      "macro_recall": 0.9135333333333333,
+      "macro_f1": 0.913528072381257,
+      "roc_auc": 0.9717449244444445,
+      "confusion_matrix": {
+        "labels": [
+          "legit",
+          "dga"
+        ],
+        "matrix": [
+          [
+            6910,
+            590
+          ],
+          [
+            707,
+            6793
+          ]
+        ]
+      },
+      "false_positive_count": 590,
+      "false_negative_count": 707,
+      "false_positive_rate": 0.07866666666666666,
+      "false_negative_rate": 0.09426666666666667
+    }
+  },
+  {
+    "C": 10.0,
+    "metrics": {
+      "accuracy": 0.938,
+      "dga_precision": 0.9424838362068966,
+      "dga_recall": 0.9329333333333333,
+      "macro_precision": 0.9380449804054547,
+      "macro_recall": 0.938,
+      "macro_f1": 0.9379984083502517,
+      "roc_auc": 0.9830895111111111,
+      "confusion_matrix": {
+        "labels": [
+          "legit",
+          "dga"
+        ],
+        "matrix": [
+          [
+            7073,
+            427
+          ],
+          [
+            503,
+            6997
+          ]
+        ]
+      },
+      "false_positive_count": 427,
+      "false_negative_count": 503,
+      "false_positive_rate": 0.056933333333333336,
+      "false_negative_rate": 0.06706666666666666
+    }
+  }
+]

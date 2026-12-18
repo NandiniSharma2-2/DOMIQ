@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>DOMIQ Result</title>
+    <link rel="stylesheet" href="../popup/popup.css">
+    <link rel="stylesheet" href="result.css">
+  </head>
+  <body>
+    <main class="container">
+      <header class="brandbar">
+        <div class="brand-lockup">
+          <span class="brand-mark" aria-hidden="true">D</span>
+          <div>
+            <p class="brand-name">DOMIQ</p>
+            <p class="brand-subtitle">DOMAIN INTELLIGENCE SYSTEM</p>
+          </div>
+        </div>
+        <span class="local-indicator"><span aria-hidden="true"></span> LOCAL</span>
+      </header>
+
+      <section class="terminal-window" aria-labelledby="window-title">
+        <div class="window-titlebar" aria-hidden="true">
+          <span>INCOMING_SIGNAL</span>
+          <span class="window-controls"><i></i><i></i><i></i></span>
+        </div>
+        <div class="window-content">
+          <p class="eyebrow">02 / INVESTIGATION</p>
+          <h1 id="window-title">Domain trace</h1>
+          <div class="status-row">
+            <p id="status" class="status loading" role="status" aria-live="polite">
+              Tracing domain patterns...
+            </p>
+            <button id="retry-button" class="retry-button" type="button" hidden>RETRY</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="result" class="result-card" aria-label="Domain analysis" hidden></section>
+      <footer class="footer-note"><span aria-hidden="true">+</span> MODEL SIGNALS ARE NOT VERDICTS</footer>
+    </main>
+    <script src="result.js"></script>
+  </body>
+</html>

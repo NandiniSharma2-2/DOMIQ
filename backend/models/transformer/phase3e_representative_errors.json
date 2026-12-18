@@ -1,0 +1,998 @@
+{
+  "test": {
+    "tfidf_logistic_regression": {
+      "false_positives_representative": [
+        {
+          "domain": "cnlx.la",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.997018933946314
+        },
+        {
+          "domain": "wishwishwish.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9815926117485699
+        },
+        {
+          "domain": "eslemnur.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9798971813449332
+        },
+        {
+          "domain": "cekuj.to",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9784971138201919
+        },
+        {
+          "domain": "fnr.lu",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9753726056118404
+        },
+        {
+          "domain": "sgag.sg",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9732854893948212
+        },
+        {
+          "domain": "gsnu.info",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9725842935732772
+        },
+        {
+          "domain": "christojeanneclaude.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9660076665591733
+        },
+        {
+          "domain": "eycb.eu",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.964336345090162
+        },
+        {
+          "domain": "docsyg.ru",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.964292428664906
+        },
+        {
+          "domain": "temperatur.nu",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9642519111779783
+        },
+        {
+          "domain": "kob.su",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9553498763946655
+        },
+        {
+          "domain": "jzfjw.cn",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9538446608952383
+        },
+        {
+          "domain": "jpokok.info",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9533002528737882
+        },
+        {
+          "domain": "elysiumtk.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9507627068593483
+        },
+        {
+          "domain": "javonon.tj",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9490069581661009
+        },
+        {
+          "domain": "pomogaem.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9467113030587585
+        },
+        {
+          "domain": "beond.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9436523957001953
+        },
+        {
+          "domain": "muloqot.uz",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9409289821417863
+        },
+        {
+          "domain": "agatreatment.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9391321856413113
+        }
+      ],
+      "false_negatives_representative": [
+        {
+          "domain": "di7s1q7cx6n0.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.0004599166450195182
+        },
+        {
+          "domain": "havs1yb81ens.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.0034105621801953936
+        },
+        {
+          "domain": "zxflya.com.br",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.00727398189452752
+        },
+        {
+          "domain": "will-framing.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.008322100656589454
+        },
+        {
+          "domain": "toolkitheadphones.org",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.011439274966274747
+        },
+        {
+          "domain": "xstair.co.kr",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.013051148128456118
+        },
+        {
+          "domain": "southeast-innovations.in",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.0132842502014748
+        },
+        {
+          "domain": "kanadatr.ru",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.01351656267895966
+        },
+        {
+          "domain": "springfieldphotoshop.ad",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.01361047495877859
+        },
+        {
+          "domain": "heter.com.tr",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.015721190247575647
+        },
+        {
+          "domain": "cdvdict.org",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.016898176357490132
+        },
+        {
+          "domain": "soft-machine.cz",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.01691124405835474
+        },
+        {
+          "domain": "brushlay-string.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.020782908899706423
+        },
+        {
+          "domain": "channelfear-movie.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.021827868969767638
+        },
+        {
+          "domain": "teen-cubic.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.02438584546672046
+        },
+        {
+          "domain": "ultramodules.in",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.026800449180595886
+        },
+        {
+          "domain": "filorna.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.027797624417504625
+        },
+        {
+          "domain": "darzt.com.br",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.02821933305024822
+        },
+        {
+          "domain": "shelfonto.pro",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.030577422032040478
+        },
+        {
+          "domain": "percampanaes.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.030678415661293618
+        }
+      ],
+      "false_positive_count": 376,
+      "false_negative_count": 530
+    },
+    "transformer": {
+      "false_positives_representative": [
+        {
+          "domain": "lulujjs.info",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9995278120040894
+        },
+        {
+          "domain": "ff5bd8d9f8df.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9992063641548157
+        },
+        {
+          "domain": "clubvwgolf.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9987488985061646
+        },
+        {
+          "domain": "zakonbiz.ru",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9983443021774292
+        },
+        {
+          "domain": "oakviewmedicalassociates.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9974454641342163
+        },
+        {
+          "domain": "bbwhotxxx.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9973711967468262
+        },
+        {
+          "domain": "fuckxxx.org",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.99722820520401
+        },
+        {
+          "domain": "effixnews.fr",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9966179728507996
+        },
+        {
+          "domain": "didymus.org",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.996566891670227
+        },
+        {
+          "domain": "gotovite.ru",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9964344501495361
+        },
+        {
+          "domain": "eurogym.info",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9963716268539429
+        },
+        {
+          "domain": "rokusei.info",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9963192939758301
+        },
+        {
+          "domain": "webofgift.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.995489776134491
+        },
+        {
+          "domain": "aibolita.ru",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9952027797698975
+        },
+        {
+          "domain": "oneflow.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9951227307319641
+        },
+        {
+          "domain": "picibaba.hu",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9949970245361328
+        },
+        {
+          "domain": "gofollett.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9939325451850891
+        },
+        {
+          "domain": "clubwrx.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9938178658485413
+        },
+        {
+          "domain": "gaconnect.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9930098056793213
+        },
+        {
+          "domain": "lazymyc.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9925912618637085
+        }
+      ],
+      "false_negatives_representative": [
+        {
+          "domain": "field-trade-tackle.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.00139421911444515
+        },
+        {
+          "domain": "faavun.co.kr",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.0025186650454998016
+        },
+        {
+          "domain": "sermonecanoergo.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.0025191884487867355
+        },
+        {
+          "domain": "brushlay-string.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.0029255645349621773
+        },
+        {
+          "domain": "animashocabrogati.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.003507904475554824
+        },
+        {
+          "domain": "heter.com.tr",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.003743394510820508
+        },
+        {
+          "domain": "libraryulcapver.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.004524471703916788
+        },
+        {
+          "domain": "jointweather.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.004982855636626482
+        },
+        {
+          "domain": "librarypever.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.005102388095110655
+        },
+        {
+          "domain": "thermaleugene.mo",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.00534053985029459
+        },
+        {
+          "domain": "sitespoet.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.005507843103259802
+        },
+        {
+          "domain": "negotiation-seek.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.005616514477878809
+        },
+        {
+          "domain": "refiaoapp.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.005787798203527927
+        },
+        {
+          "domain": "theologicalillis.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.006284033413976431
+        },
+        {
+          "domain": "relprenvuav.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.006305717397481203
+        },
+        {
+          "domain": "impact-appear.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.006415506359189749
+        },
+        {
+          "domain": "rewardsformula.pro",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.006582371424883604
+        },
+        {
+          "domain": "rollerlegal.am",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.006593405734747648
+        },
+        {
+          "domain": "ultramodules.in",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.006657487712800503
+        },
+        {
+          "domain": "shelfonto.pro",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.006794850807636976
+        }
+      ],
+      "false_positive_count": 558,
+      "false_negative_count": 420
+    }
+  },
+  "holdout": {
+    "tfidf_logistic_regression": {
+      "false_positives_representative": [
+        {
+          "domain": "gdson.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.982935671331135
+        },
+        {
+          "domain": "pnl.info",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9785182100185733
+        },
+        {
+          "domain": "qiseshequ.info",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9775435206565554
+        },
+        {
+          "domain": "jacekamdajedem.info",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9750740699594889
+        },
+        {
+          "domain": "atgj.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9625767961835188
+        },
+        {
+          "domain": "mojbecej.rs",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9484756060600997
+        },
+        {
+          "domain": "ewfzv.top",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9431616618064731
+        },
+        {
+          "domain": "uyduca.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9423417088187558
+        },
+        {
+          "domain": "minepiece.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.934439580526394
+        },
+        {
+          "domain": "nu2.nu",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9342842309340653
+        },
+        {
+          "domain": "mawareeth.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.924370688104187
+        },
+        {
+          "domain": "ledsitling.pro",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.91989409655958
+        },
+        {
+          "domain": "bom.mu",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9080065072382764
+        },
+        {
+          "domain": "s-bux.ru",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9054749859632375
+        },
+        {
+          "domain": "wpfr.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9044508379422949
+        },
+        {
+          "domain": "zglww.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9044368835302338
+        },
+        {
+          "domain": "qoqoj.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.8993365928901216
+        },
+        {
+          "domain": "yksivaihde.net",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.8892261129276995
+        },
+        {
+          "domain": "yavix.ru",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.8885623286130419
+        },
+        {
+          "domain": "waffenprudlo.de",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.8881594866256078
+        }
+      ],
+      "false_negatives_representative": [
+        {
+          "domain": "woodenmason.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.014770225289873885
+        },
+        {
+          "domain": "scottishdownloaded.net",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.017287676933238634
+        },
+        {
+          "domain": "cmwfs.fr",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.017907621419779987
+        },
+        {
+          "domain": "validity-estonia.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.0186006309573689
+        },
+        {
+          "domain": "vegas-meta.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.0223856877494645
+        },
+        {
+          "domain": "sportsdoctor.eu",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.025098784333613025
+        },
+        {
+          "domain": "yeat.sk",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.026044453670489482
+        },
+        {
+          "domain": "titanspain.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.028552384064520365
+        },
+        {
+          "domain": "fobdism.de",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.02905420700785952
+        },
+        {
+          "domain": "tracker-medieval.it",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.029226043934657674
+        },
+        {
+          "domain": "xtfunilmytab.ir",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.03203068025581825
+        },
+        {
+          "domain": "channellandscaperingtree.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.03283385898236142
+        },
+        {
+          "domain": "virtually-florist.org",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.03651906958568873
+        },
+        {
+          "domain": "institutarobertmartino.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.03869171339338813
+        },
+        {
+          "domain": "natrilka.ru",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.03907976191098963
+        },
+        {
+          "domain": "serviceothers.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.039572151020915686
+        },
+        {
+          "domain": "dezyfzmi.pl",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.04057803677984833
+        },
+        {
+          "domain": "oslutin.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.04074146016532626
+        },
+        {
+          "domain": "xelprca.es",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.04299476608674016
+        },
+        {
+          "domain": "showsfire.la",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.0453438768739336
+        }
+      ],
+      "false_positive_count": 219,
+      "false_negative_count": 276
+    },
+    "transformer": {
+      "false_positives_representative": [
+        {
+          "domain": "efpia.eu",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9985507130622864
+        },
+        {
+          "domain": "manao.eu",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9974875450134277
+        },
+        {
+          "domain": "helpz.eu",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9965967535972595
+        },
+        {
+          "domain": "fomojomo.ru",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9964458346366882
+        },
+        {
+          "domain": "kupivsem.ru",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9963938593864441
+        },
+        {
+          "domain": "venugita.ru",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9961846470832825
+        },
+        {
+          "domain": "cupydo.hu",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9959880709648132
+        },
+        {
+          "domain": "happydiwali2016greetingssms.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9959122538566589
+        },
+        {
+          "domain": "bhojpurixp.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9958468079566956
+        },
+        {
+          "domain": "usuwanie-azbestu.biz",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9953151941299438
+        },
+        {
+          "domain": "wspia.eu",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.995014488697052
+        },
+        {
+          "domain": "uggadgets.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9949670433998108
+        },
+        {
+          "domain": "comoescreverumaboaredacao.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9947251677513123
+        },
+        {
+          "domain": "piezomqlgj.site",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9938322305679321
+        },
+        {
+          "domain": "jacekamdajedem.info",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.992149829864502
+        },
+        {
+          "domain": "ryskkbysh.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9914094805717468
+        },
+        {
+          "domain": "fujiyamajapanesesteakhouse.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9910666346549988
+        },
+        {
+          "domain": "kwkgutachten.de",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.990639328956604
+        },
+        {
+          "domain": "ftbucket.info",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9906299710273743
+        },
+        {
+          "domain": "sonysix.com",
+          "true_label": "legit",
+          "predicted_label": "dga",
+          "dga_score": 0.9900465607643127
+        }
+      ],
+      "false_negatives_representative": [
+        {
+          "domain": "list-drink-jacket.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.001533985836431384
+        },
+        {
+          "domain": "aaekosriri.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.001592821441590786
+        },
+        {
+          "domain": "woodenmason.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.0021953482646495104
+        },
+        {
+          "domain": "contraforindulg.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.002621204126626253
+        },
+        {
+          "domain": "broloitshikkdrrqi.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.0035536184441298246
+        },
+        {
+          "domain": "serviceothers.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.004782996606081724
+        },
+        {
+          "domain": "tomatoeshotel.am",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.005351818632334471
+        },
+        {
+          "domain": "controldiscover.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.00615707878023386
+        },
+        {
+          "domain": "showsfire.la",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.006566077936440706
+        },
+        {
+          "domain": "tonelikelihood.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.008413172326982021
+        },
+        {
+          "domain": "tractpast.lv",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.008460958488285542
+        },
+        {
+          "domain": "youconfessionalia.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.009315085597336292
+        },
+        {
+          "domain": "cuekomavuitcda.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.009882776066660881
+        },
+        {
+          "domain": "wifedanger.org",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.010553351603448391
+        },
+        {
+          "domain": "thumbs-groups.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.011496561579406261
+        },
+        {
+          "domain": "aislirb.in",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.01153800543397665
+        },
+        {
+          "domain": "campanasulit.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.011867756024003029
+        },
+        {
+          "domain": "secretscopying.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.012083045206964016
+        },
+        {
+          "domain": "paronoseuangsua.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.012272430583834648
+        },
+        {
+          "domain": "avpantpunto.com",
+          "true_label": "dga",
+          "predicted_label": "legit",
+          "dga_score": 0.01306693535298109
+        }
+      ],
+      "false_positive_count": 324,
+      "false_negative_count": 241
+    }
+  }
+}
